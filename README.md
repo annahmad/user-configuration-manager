@@ -76,3 +76,6 @@ python user_config_manager.py
 
 - Python 3
 - Built-in dictionary methods (`.items()`, `del`, `in`)
+
+## Author
+Ann Ahmad
