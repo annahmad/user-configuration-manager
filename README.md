@@ -1,6 +1,7 @@
 # User Configuration Manager
 
-A Python lab project that allows users to manage their configuration settings such as theme, language, and notifications through a set of custom functions.
+A Python lab project that allows users to manage their configuration settings such as theme, language, and notifications through a set of custom functions. Built as part of the [freeCodeCamp Python Certification]((https://www.freecodecamp.org/learn/python-v9)).
+ 
 
 ## What It Does
 
